@@ -7,4 +7,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0262-trips-and-users](https://github.com/siddharthsingh18/siddharth-code/tree/master/0262-trips-and-users) |
+## Array
+|  |
+| ------- |
+| [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
+## Hash Table
+|  |
+| ------- |
+| [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
+## String
+|  |
+| ------- |
+| [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
+## Counting
+|  |
+| ------- |
+| [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 <!---LeetCode Topics End-->
