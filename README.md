@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Sorting
 |  |
@@ -80,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Dynamic Programming
 |  |
