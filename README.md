@@ -138,5 +138,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0328-odd-even-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0328-odd-even-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/siddharthsingh18/siddharth-code/tree/master/0725-split-linked-list-in-parts) |
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 <!---LeetCode Topics End-->
