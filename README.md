@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
