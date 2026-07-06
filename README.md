@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
+| [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 ## Number Theory
@@ -176,4 +177,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/siddharthsingh18/siddharth-code/tree/master/0278-first-bad-version) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
