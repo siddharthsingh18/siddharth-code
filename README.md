@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/siddharthsingh18/siddharth-code/tree/master/0278-first-bad-version) |
 ## Linked List
 |  |
 | ------- |
@@ -171,4 +172,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/siddharthsingh18/siddharth-code/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
