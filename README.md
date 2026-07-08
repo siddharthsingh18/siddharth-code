@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0859-buddy-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0859-buddy-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2053-kth-distinct-string-in-an-array) |
