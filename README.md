@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/siddharthsingh18/siddharth-code/tree/master/0238-product-of-array-except-self) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
+| [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
 | [0697-degree-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 | [0748-shortest-completing-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0748-shortest-completing-word) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Two Pointers
@@ -222,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
 <!---LeetCode Topics End-->
