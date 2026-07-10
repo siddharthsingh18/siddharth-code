@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/siddharthsingh18/siddharth-code/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/siddharthsingh18/siddharth-code/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/siddharthsingh18/siddharth-code/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/siddharthsingh18/siddharth-code/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/siddharthsingh18/siddharth-code/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/siddharthsingh18/siddharth-code/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1859-sorting-the-sentence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1859-sorting-the-sentence) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
