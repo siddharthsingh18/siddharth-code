@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
+| [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
+| [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 ## String
 |  |
 | ------- |
@@ -96,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/siddharthsingh18/siddharth-code/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 ## Counting
 |  |
 | ------- |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
+| [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 ## Two Pointers
 |  |
 | ------- |
