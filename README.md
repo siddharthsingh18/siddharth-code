@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 ## String
 |  |
 | ------- |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 ## Two Pointers
 |  |
 | ------- |
