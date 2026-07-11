@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2733-neither-minimum-nor-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2733-neither-minimum-nor-maximum) |
 | [2784-check-if-array-is-good](https://github.com/siddharthsingh18/siddharth-code/tree/master/2784-check-if-array-is-good) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
+| [2733-neither-minimum-nor-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2733-neither-minimum-nor-maximum) |
 | [2784-check-if-array-is-good](https://github.com/siddharthsingh18/siddharth-code/tree/master/2784-check-if-array-is-good) |
 ## Two Pointers
 |  |
