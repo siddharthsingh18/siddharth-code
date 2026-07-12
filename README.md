@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0022-generate-parentheses) |
 | [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
 | [0459-repeated-substring-pattern](https://github.com/siddharthsingh18/siddharth-code/tree/master/0459-repeated-substring-pattern) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0022-generate-parentheses) |
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
 ## Matrix
 |  |
@@ -226,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0022-generate-parentheses) |
 | [0113-path-sum-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0113-path-sum-ii) |
 ## Tree
 |  |
