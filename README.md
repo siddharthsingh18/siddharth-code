@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0748-shortest-completing-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0748-shortest-completing-word) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
 | [0804-unique-morse-code-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0804-unique-morse-code-words) |
+| [0806-number-of-lines-to-write-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0806-number-of-lines-to-write-string) |
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0748-shortest-completing-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0748-shortest-completing-word) |
 | [0796-rotate-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0804-unique-morse-code-words) |
+| [0806-number-of-lines-to-write-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0806-number-of-lines-to-write-string) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0859-buddy-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
