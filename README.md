@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
+| [0944-delete-columns-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0944-delete-columns-to-make-sorted) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/siddharthsingh18/siddharth-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0859-buddy-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
+| [0944-delete-columns-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0944-delete-columns-to-make-sorted) |
 | [1859-sorting-the-sentence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
