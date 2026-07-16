@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
+| [3798-largest-even-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/3798-largest-even-number) |
 | [3803-count-residue-prefixes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3803-count-residue-prefixes) |
 | [3813-vowel-consonant-score](https://github.com/siddharthsingh18/siddharth-code/tree/master/3813-vowel-consonant-score) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
