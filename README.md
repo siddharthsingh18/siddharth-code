@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/siddharthsingh18/siddharth-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1528-shuffle-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1528-shuffle-string) |
+| [1598-crawler-log-folder](https://github.com/siddharthsingh18/siddharth-code/tree/master/1598-crawler-log-folder) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/siddharthsingh18/siddharth-code/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/siddharthsingh18/siddharth-code/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1544-make-the-string-great](https://github.com/siddharthsingh18/siddharth-code/tree/master/1544-make-the-string-great) |
 | [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1576-replace-all-s-to-avoid-consecutive-repeating-characters) |
 | [1592-rearrange-spaces-between-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/1592-rearrange-spaces-between-words) |
+| [1598-crawler-log-folder](https://github.com/siddharthsingh18/siddharth-code/tree/master/1598-crawler-log-folder) |
 | [1859-sorting-the-sentence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -327,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/siddharthsingh18/siddharth-code/tree/master/1544-make-the-string-great) |
+| [1598-crawler-log-folder](https://github.com/siddharthsingh18/siddharth-code/tree/master/1598-crawler-log-folder) |
 ## Greedy
 |  |
 | ------- |
