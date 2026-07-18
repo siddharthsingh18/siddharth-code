@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/siddharthsingh18/siddharth-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1528-shuffle-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1528-shuffle-string) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/siddharthsingh18/siddharth-code/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/1619-mean-of-array-after-removing-some-elements) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/siddharthsingh18/siddharth-code/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/siddharthsingh18/siddharth-code/tree/master/1436-destination-city) |
 | [1496-path-crossing](https://github.com/siddharthsingh18/siddharth-code/tree/master/1496-path-crossing) |
 | [1507-reformat-date](https://github.com/siddharthsingh18/siddharth-code/tree/master/1507-reformat-date) |
+| [1528-shuffle-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1528-shuffle-string) |
 | [1859-sorting-the-sentence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
