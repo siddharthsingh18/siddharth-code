@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1629-slowest-key](https://github.com/siddharthsingh18/siddharth-code/tree/master/1629-slowest-key) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/siddharthsingh18/siddharth-code/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/siddharthsingh18/siddharth-code/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/siddharthsingh18/siddharth-code/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1496-path-crossing](https://github.com/siddharthsingh18/siddharth-code/tree/master/1496-path-crossing) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/siddharthsingh18/siddharth-code/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1598-crawler-log-folder](https://github.com/siddharthsingh18/siddharth-code/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1629-slowest-key](https://github.com/siddharthsingh18/siddharth-code/tree/master/1629-slowest-key) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1859-sorting-the-sentence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/siddharthsingh18/siddharth-code/tree/master/1189-maximum-number-of-balloons) |
 | [1370-increasing-decreasing-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1370-increasing-decreasing-string) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1897-redistribute-characters-to-make-all-strings-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/1897-redistribute-characters-to-make-all-strings-equal) |
@@ -388,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0191-number-of-1-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0191-number-of-1-bits) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Simulation
 |  |
 | ------- |
