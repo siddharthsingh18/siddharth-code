@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/siddharthsingh18/siddharth-code/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2299-strong-password-checker-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/2299-strong-password-checker-ii) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
