@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0262-trips-and-users](https://github.com/siddharthsingh18/siddharth-code/tree/master/0262-trips-and-users) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/siddharthsingh18/siddharth-code/tree/master/1978-employees-whose-manager-left-the-company) |
 ## Array
 |  |
 | ------- |
