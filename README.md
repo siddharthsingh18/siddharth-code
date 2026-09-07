@@ -347,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/siddharthsingh18/siddharth-code/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
 | [1021-remove-outermost-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/1021-remove-outermost-parentheses) |
@@ -441,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/siddharthsingh18/siddharth-code/tree/master/0155-min-stack) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 ## Hash Function
 |  |
