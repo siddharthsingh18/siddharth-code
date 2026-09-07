@@ -357,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/siddharthsingh18/siddharth-code/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
+| [0901-online-stock-span](https://github.com/siddharthsingh18/siddharth-code/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/siddharthsingh18/siddharth-code/tree/master/1544-make-the-string-great) |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/siddharthsingh18/siddharth-code/tree/master/0739-daily-temperatures) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
+| [0901-online-stock-span](https://github.com/siddharthsingh18/siddharth-code/tree/master/0901-online-stock-span) |
 ## Binary Search
 |  |
 | ------- |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/siddharthsingh18/siddharth-code/tree/master/0155-min-stack) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
+| [0901-online-stock-span](https://github.com/siddharthsingh18/siddharth-code/tree/master/0901-online-stock-span) |
 ## Hash Function
 |  |
 | ------- |
@@ -490,4 +493,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0020-valid-parentheses) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/siddharthsingh18/siddharth-code/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
