@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0806-number-of-lines-to-write-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0806-number-of-lines-to-write-string) |
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
+| [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
+| [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0859-buddy-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/siddharthsingh18/siddharth-code/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
+| [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/siddharthsingh18/siddharth-code/tree/master/0134-gas-station) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
+| [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
