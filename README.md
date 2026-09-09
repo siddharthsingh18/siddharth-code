@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 | [0748-shortest-completing-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0748-shortest-completing-word) |
+| [0763-partition-labels](https://github.com/siddharthsingh18/siddharth-code/tree/master/0763-partition-labels) |
 | [0804-unique-morse-code-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0804-unique-morse-code-words) |
 | [0817-linked-list-components](https://github.com/siddharthsingh18/siddharth-code/tree/master/0817-linked-list-components) |
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0748-shortest-completing-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0748-shortest-completing-word) |
+| [0763-partition-labels](https://github.com/siddharthsingh18/siddharth-code/tree/master/0763-partition-labels) |
 | [0796-rotate-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0796-rotate-string) |
 | [0804-unique-morse-code-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0804-unique-morse-code-words) |
 | [0806-number-of-lines-to-write-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0806-number-of-lines-to-write-string) |
@@ -307,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/siddharthsingh18/siddharth-code/tree/master/0141-linked-list-cycle) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
+| [0763-partition-labels](https://github.com/siddharthsingh18/siddharth-code/tree/master/0763-partition-labels) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
@@ -379,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/siddharthsingh18/siddharth-code/tree/master/0134-gas-station) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
+| [0763-partition-labels](https://github.com/siddharthsingh18/siddharth-code/tree/master/0763-partition-labels) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/siddharthsingh18/siddharth-code/tree/master/1899-merge-triplets-to-form-target-triplet) |
