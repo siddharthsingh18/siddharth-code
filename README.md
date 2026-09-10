@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1078-occurrences-after-bigram](https://github.com/siddharthsingh18/siddharth-code/tree/master/1078-occurrences-after-bigram) |
 | [1108-defanging-an-ip-address](https://github.com/siddharthsingh18/siddharth-code/tree/master/1108-defanging-an-ip-address) |
+| [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/siddharthsingh18/siddharth-code/tree/master/1189-maximum-number-of-balloons) |
 | [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/siddharthsingh18/siddharth-code/tree/master/0131-palindrome-partitioning) |
 | [0300-longest-increasing-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/siddharthsingh18/siddharth-code/tree/master/0322-coin-change) |
+| [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
 ## Matrix
 |  |
@@ -524,4 +526,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0300-longest-increasing-subsequence) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
