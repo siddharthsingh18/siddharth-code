@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/siddharthsingh18/siddharth-code/tree/master/0091-decode-ways) |
@@ -532,4 +534,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
