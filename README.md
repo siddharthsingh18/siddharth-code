@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/siddharthsingh18/siddharth-code/tree/master/0141-linked-list-cycle) |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
+| [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/siddharthsingh18/siddharth-code/tree/master/0131-palindrome-partitioning) |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
+| [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
 | [0459-repeated-substring-pattern](https://github.com/siddharthsingh18/siddharth-code/tree/master/0459-repeated-substring-pattern) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
@@ -502,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/siddharthsingh18/siddharth-code/tree/master/0155-min-stack) |
+| [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 | [0901-online-stock-span](https://github.com/siddharthsingh18/siddharth-code/tree/master/0901-online-stock-span) |
 ## Hash Function
@@ -578,4 +581,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0056-merge-intervals) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
