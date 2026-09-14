@@ -477,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0191-number-of-1-bits) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Simulation
 |  |
 | ------- |
