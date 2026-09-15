@@ -1,14 +1,12 @@
 class Solution {
 public:
     int maxScore(vector<int>& a, int k) {
-        int n = a.size(), total= accumulate(a.begin(), a.end(), 0);
-        int w=n-k, sum=0, mn=INT_MAX;
-        for(int i=0; i<n; i++){
-            sum+=a[i];
-            if(i>=w) sum-=a[i-w];
-            if(i>=w-1) mn=min(mn, sum);
-
+        int n=a.size(), w=n-k, s=0, mn=INT_MAX;
+        for(int i=0;i<n;i++){
+            s+=a[i];
+            if(i>=w) s-=a[i-w];
+            if(i>=w-1) mn=min(mn,s);
         }
-        return total-mn;
+        return accumulate(a.begin(),a.end(),0)-mn;
     }
 };
