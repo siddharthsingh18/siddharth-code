@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0133-clone-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/siddharthsingh18/siddharth-code/tree/master/0141-linked-list-cycle) |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0022-generate-parentheses) |
 | [0091-decode-ways](https://github.com/siddharthsingh18/siddharth-code/tree/master/0091-decode-ways) |
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0209-minimum-size-subarray-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0209-minimum-size-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
