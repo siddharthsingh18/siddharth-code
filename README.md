@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0200-number-of-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/siddharthsingh18/siddharth-code/tree/master/0238-product-of-array-except-self) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
@@ -551,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 ## Rolling Hash
 |  |
@@ -623,4 +627,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
