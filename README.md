@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1360-number-of-days-between-two-dates](https://github.com/siddharthsingh18/siddharth-code/tree/master/1360-number-of-days-between-two-dates) |
+| [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/3536-maximum-product-of-two-digits) |
 ## Number Theory
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -617,4 +619,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
