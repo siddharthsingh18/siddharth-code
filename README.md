@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0015-3sum) |
 | [0045-jump-game-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0045-jump-game-ii) |
+| [0048-rotate-image](https://github.com/siddharthsingh18/siddharth-code/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0056-merge-intervals) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/siddharthsingh18/siddharth-code/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0189-rotate-array) |
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/siddharthsingh18/siddharth-code/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
 | [0200-number-of-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/0200-number-of-islands) |
