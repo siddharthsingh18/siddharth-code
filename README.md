@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1109-corporate-flight-bookings) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siddharthsingh18/siddharth-code/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
 | [1408-string-matching-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1408-string-matching-in-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siddharthsingh18/siddharth-code/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
 ## Matrix
