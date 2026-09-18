@@ -1,18 +1,14 @@
 class Solution {
 public:
     string removeDuplicates(string s) {
-        string temp = "";
-        int i = 0;
-        
-        while (i < s.length()) {
-            if (temp.empty() || s[i] != temp.back()) {
-                temp.push_back(s[i]);
-            } else {
-                temp.pop_back();
-            }
-            i++;
+        string st;
+        for(char c:s){
+            if (st.size()>0 && st.back()==c)
+            st.pop_back();
+            else
+                st.push_back(c);
+            
         }
-        
-        return temp;
+return st;
     }
 };
