@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/siddharthsingh18/siddharth-code/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
+| [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0134-gas-station](https://github.com/siddharthsingh18/siddharth-code/tree/master/0134-gas-station) |
@@ -453,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/siddharthsingh18/siddharth-code/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/siddharthsingh18/siddharth-code/tree/master/0225-implement-stack-using-queues) |
@@ -486,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/siddharthsingh18/siddharth-code/tree/master/0739-daily-temperatures) |
@@ -708,5 +711,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
