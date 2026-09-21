@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0128-longest-consecutive-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/siddharthsingh18/siddharth-code/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0128-longest-consecutive-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/0133-clone-graph) |
 | [0141-linked-list-cycle](https://github.com/siddharthsingh18/siddharth-code/tree/master/0141-linked-list-cycle) |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
@@ -666,6 +668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/0200-number-of-islands) |
 ## Graph Theory
 |  |
