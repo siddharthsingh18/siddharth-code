@@ -1,46 +1,26 @@
 class MinStack {
+    stack<int> st, mn;
+
 public:
-    stack<long long> s;
-    long long minVal;
+    void push(int x) {
+        st.push(x);
 
-    MinStack() {
-        minVal = LLONG_MAX;
-    }
-
-    void push(int val) {
-
-        if (s.empty()) {
-            s.push(val);
-            minVal = val;
-        }
-        else if (val < minVal) {
-            s.push(2LL * val - minVal);
-            minVal = val;
-        }
-        else {
-            s.push(val);
-        }
+        if(mn.empty() || x <= mn.top())
+            mn.push(x);
     }
 
     void pop() {
+        if(st.top() == mn.top())
+            mn.pop();
 
-        if (s.top() < minVal) {
-            minVal = 2LL * minVal - s.top();
-        }
-
-        s.pop();
+        st.pop();
     }
 
     int top() {
-
-        if (s.top() < minVal) {
-            return (int)minVal;
-        }
-
-        return (int)s.top();
+        return st.top();
     }
 
     int getMin() {
-        return (int)minVal;
+        return mn.top();
     }
 };
