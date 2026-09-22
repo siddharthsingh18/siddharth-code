@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
 | [0944-delete-columns-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0944-delete-columns-to-make-sorted) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0953-verifying-an-alien-dictionary](https://github.com/siddharthsingh18/siddharth-code/tree/master/0953-verifying-an-alien-dictionary) |
 | [1002-find-common-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1004-max-consecutive-ones-iii) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/siddharthsingh18/siddharth-code/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -579,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2974-minimum-number-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/2974-minimum-number-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
@@ -729,6 +732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Monotonic Queue
 |  |
 | ------- |
