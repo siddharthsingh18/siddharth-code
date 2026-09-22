@@ -536,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/siddharthsingh18/siddharth-code/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/siddharthsingh18/siddharth-code/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0206-reverse-linked-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0328-odd-even-linked-list) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 | [0725-split-linked-list-in-parts](https://github.com/siddharthsingh18/siddharth-code/tree/master/0725-split-linked-list-in-parts) |
