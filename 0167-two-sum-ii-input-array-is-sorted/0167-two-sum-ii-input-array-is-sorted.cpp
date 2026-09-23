@@ -5,7 +5,7 @@ public:
         while(l<r){
             int s=a[l] +a[r];
             if(s==target) return{l+1,r+1};
-            if(s<target) l++;
+            else if(s<target) l++;
             else r--;
         }
         return {};
