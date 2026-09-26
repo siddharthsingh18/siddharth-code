@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/siddharthsingh18/siddharth-code/tree/master/0304-range-sum-query-2d-immutable) |
 | [0322-coin-change](https://github.com/siddharthsingh18/siddharth-code/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
+| [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
@@ -417,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0443-string-compression](https://github.com/siddharthsingh18/siddharth-code/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
@@ -552,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/siddharthsingh18/siddharth-code/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0852-peak-index-in-a-mountain-array) |
