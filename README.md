@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/siddharthsingh18/siddharth-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/siddharthsingh18/siddharth-code/tree/master/0134-gas-station) |
 | [0137-single-number-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0137-single-number-ii) |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
 | [0091-decode-ways](https://github.com/siddharthsingh18/siddharth-code/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0097-interleaving-string) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/siddharthsingh18/siddharth-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/siddharthsingh18/siddharth-code/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0213-house-robber-ii) |
