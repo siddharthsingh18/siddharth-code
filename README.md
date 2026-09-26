@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0213-house-robber-ii) |
+| [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/siddharthsingh18/siddharth-code/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
+| [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0056-merge-intervals) |
+| [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
