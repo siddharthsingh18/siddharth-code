@@ -483,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0113-path-sum-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0113-path-sum-ii) |
@@ -503,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -604,6 +607,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0111-minimum-depth-of-binary-tree) |
