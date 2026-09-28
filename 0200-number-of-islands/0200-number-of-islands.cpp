@@ -1,26 +1,29 @@
 class Solution {
 public:
-    int numIslands(vector<vector<char>>& grid) {
-       int m =grid.size(), n =grid[0].size();
-       int ans=0;
-       function<void(int, int)> dfs=[&](int i, int j){
-        if(i<0 || i>=m || j<0 || j>=n || grid[i][j] == '0')
-        return;
-        grid[i][j]='0';
-        dfs(i,j-1);
-        dfs(i,j+1);
-        dfs(i-1,j);
-        dfs(i+1,j);
-       } ;
-       for(int i=0; i<m; i++) {
-        for(int j=0; j<n; j++) {
-            if (grid[i][j]=='1') {
-                ans++;
-                dfs(i, j);
+    void dfs(vector<vector<char>>& g, int i, int j) {
+        if(i<0 || j<0 || i>=g.size() || j>=g[0].size() || g[i][j]=='0')
+            return;
+
+        g[i][j] = '0';
+
+        dfs(g,i+1,j);
+        dfs(g,i-1,j);
+        dfs(g,i,j+1);
+        dfs(g,i,j-1);
+    }
+
+    int numIslands(vector<vector<char>>& g) {
+        int ans = 0;
+
+        for(int i=0; i<g.size(); i++) {
+            for(int j=0; j<g[0].size(); j++) {
+                if(g[i][j]=='1') {
+                    ans++;
+                    dfs(g,i,j);
+                }
             }
         }
-       }
-       return ans;
 
+        return ans;
     }
 };
