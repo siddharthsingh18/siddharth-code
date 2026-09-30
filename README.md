@@ -316,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/siddharthsingh18/siddharth-code/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
@@ -653,6 +654,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0191-number-of-1-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/siddharthsingh18/siddharth-code/tree/master/0231-power-of-two) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
 | [1009-complement-of-base-10-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1009-complement-of-base-10-integer) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -734,6 +736,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/siddharthsingh18/siddharth-code/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/siddharthsingh18/siddharth-code/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
