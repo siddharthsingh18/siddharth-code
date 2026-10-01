@@ -662,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/siddharthsingh18/siddharth-code/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
+| [0693-binary-number-with-alternating-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1009-complement-of-base-10-integer) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2220-minimum-bit-flips-to-convert-number) |
