@@ -468,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/siddharthsingh18/siddharth-code/tree/master/0322-coin-change) |
+| [0338-counting-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0338-counting-bits) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
@@ -665,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/siddharthsingh18/siddharth-code/tree/master/0231-power-of-two) |
 | [0260-single-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0338-counting-bits) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
 | [0693-binary-number-with-alternating-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1009-complement-of-base-10-integer) |
