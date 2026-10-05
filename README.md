@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
+| [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0503-next-greater-element-ii) |
@@ -324,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
+| [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -668,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0338-counting-bits) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
+| [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0693-binary-number-with-alternating-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1009-complement-of-base-10-integer) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
