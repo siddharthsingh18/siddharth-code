@@ -9,6 +9,4 @@ public:
         }
     return ones;
     }
-
-    
 };
