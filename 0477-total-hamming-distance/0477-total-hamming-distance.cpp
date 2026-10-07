@@ -6,7 +6,7 @@ public:
         int ones=0;
         for(int x:nums)
             ones+=(x>>bit)&1;
-            ans+=(ones)*(n-ones);
+            ans+=ones*(n-ones);
         }
         return ans;
     }
