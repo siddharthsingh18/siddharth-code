@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/siddharthsingh18/siddharth-code/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/1913-maximum-product-difference-between-two-pairs) |
+| [1920-build-array-from-permutation](https://github.com/siddharthsingh18/siddharth-code/tree/master/1920-build-array-from-permutation) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/siddharthsingh18/siddharth-code/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -688,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1920-build-array-from-permutation](https://github.com/siddharthsingh18/siddharth-code/tree/master/1920-build-array-from-permutation) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2974-minimum-number-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/2974-minimum-number-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
