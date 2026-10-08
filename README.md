@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1360-number-of-days-between-two-dates](https://github.com/siddharthsingh18/siddharth-code/tree/master/1360-number-of-days-between-two-dates) |
 | [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/3536-maximum-product-of-two-digits) |
 ## Number Theory
