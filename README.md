@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/siddharthsingh18/siddharth-code/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2733-neither-minimum-nor-maximum) |
@@ -678,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1009-complement-of-base-10-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1009-complement-of-base-10-integer) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2220-minimum-bit-flips-to-convert-number) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/siddharthsingh18/siddharth-code/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Simulation
 |  |
 | ------- |
@@ -698,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
+| [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/siddharthsingh18/siddharth-code/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Game Theory
 |  |
 | ------- |
