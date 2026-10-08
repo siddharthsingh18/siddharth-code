@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/siddharthsingh18/siddharth-code/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/siddharthsingh18/siddharth-code/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/siddharthsingh18/siddharth-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/siddharthsingh18/siddharth-code/tree/master/0131-palindrome-partitioning) |
@@ -660,6 +662,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/siddharthsingh18/siddharth-code/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0137-single-number-ii) |
