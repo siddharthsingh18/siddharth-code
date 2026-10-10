@@ -1,3 +1,10 @@
+LeetCode proves your count, not your code. Your profile shows 500+ solved, but recruiters can’t see your submissions, so they can’t judge how you write code. A GitHub repo lets them read it: naming, structure, edge cases and complexity notes.
+Your GitHub currently contradicts your resume. Your README says “C++ & DSA,” but your repos are almost all Python, JavaScript and notebooks. A C++ solutions repo fixes that mismatch, and the language bar on your profile will show C++.
+It makes your claim checkable. Anyone can write “500+ problems.” A repo with commit history, organized by topic (arrays, DP, graphs, trees), is much harder to fake. Interviewers often open the link and ask about a solution, and that conversation goes better when it’s your documented code.
+It shows engineering habits. A short README, a clean folder structure and a comment on each solution with its time and space complexity show how you work, not just that you can solve problems.
+It’s your own revision notebook. Before placement season or an online assessment, you can look up your approach to a pattern (sliding window, two pointers, DP on grids) in seconds, instead of searching through LeetCode history.
+It’s a backup. Your earlier report couldn’t find your LeetCode profile because it searched the wrong handle. Accounts get renamed or deleted, and a repo is a copy you control.
+It supports the “problem solver” signal for ML roles. Many AI/ML internship screens still start with a coding round, and a visible DSA repo shows you can pass it.
 # siddharth-code
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 
