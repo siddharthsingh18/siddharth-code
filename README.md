@@ -337,6 +337,7 @@ To practice writing readable, well-documented code under constraints.
 | [0002-add-two-numbers](https://github.com/siddharthsingh18/siddharth-code/tree/master/0002-add-two-numbers) |
 | [0048-rotate-image](https://github.com/siddharthsingh18/siddharth-code/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
+| [0070-climbing-stairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0172-factorial-trailing-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0189-rotate-array) |
@@ -486,6 +487,7 @@ To practice writing readable, well-documented code under constraints.
 | [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0064-minimum-path-sum) |
+| [0070-climbing-stairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/siddharthsingh18/siddharth-code/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0097-interleaving-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siddharthsingh18/siddharth-code/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -904,6 +906,7 @@ To practice writing readable, well-documented code under constraints.
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
