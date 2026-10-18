@@ -118,6 +118,7 @@ To practice writing readable, well-documented code under constraints.
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1528-shuffle-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1528-shuffle-string) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1598-crawler-log-folder](https://github.com/siddharthsingh18/siddharth-code/tree/master/1598-crawler-log-folder) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/siddharthsingh18/siddharth-code/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1619-mean-of-array-after-removing-some-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/1619-mean-of-array-after-removing-some-elements) |
@@ -353,6 +354,7 @@ To practice writing readable, well-documented code under constraints.
 | [1360-number-of-days-between-two-dates](https://github.com/siddharthsingh18/siddharth-code/tree/master/1360-number-of-days-between-two-dates) |
 | [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/3536-maximum-product-of-two-digits) |
@@ -499,6 +501,7 @@ To practice writing readable, well-documented code under constraints.
 | [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siddharthsingh18/siddharth-code/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
 ## Matrix
 |  |
@@ -532,6 +535,7 @@ To practice writing readable, well-documented code under constraints.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -560,6 +564,7 @@ To practice writing readable, well-documented code under constraints.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Stack
 |  |
 | ------- |
@@ -674,6 +679,7 @@ To practice writing readable, well-documented code under constraints.
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -681,6 +687,7 @@ To practice writing readable, well-documented code under constraints.
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -810,11 +817,13 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/0200-number-of-islands) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Graph Theory
 |  |
 | ------- |
@@ -896,4 +905,9 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Fermat's Little Theorem
+|  |
+| ------- |
+| [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 <!---LeetCode Topics End-->
