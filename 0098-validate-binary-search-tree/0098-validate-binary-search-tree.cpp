@@ -11,9 +11,9 @@
  */
 class Solution {
 public:
-    bool f(TreeNode* r, long long l, long long h){
-    if(!r) return true;
-    if(r->val <= l || r->val>= h) return false;
+    bool f(TreeNode* r,long long l, long long h){
+        if(!r) return true;
+        if(r->val<=l || r->val>=h) return false;
     return f(r->left,l,r->val) && f(r->right,r->val,h);
     }
     bool isValidBST(TreeNode* root) {
