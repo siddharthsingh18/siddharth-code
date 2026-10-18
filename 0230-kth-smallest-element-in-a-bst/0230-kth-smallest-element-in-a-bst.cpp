@@ -11,13 +11,19 @@
  */
 class Solution {
 public:
-int k=0;
-    int kthSmallest(TreeNode* root, int K) {
-        if(!root) return -1;
-        int left=kthSmallest(root->left,K);
-        if(left!=-1) return left;
-        if(++k==K)
-        return root->val;
-return kthSmallest(root->right,K);
+    void dfs(TreeNode* root, vector<int>& a){
+     if  (!root)  return;
+    a.push_back(root->val);
+    dfs(root->left,a);
+    dfs(root->right,a);
+    }
+    
+    
+    
+        int kthSmallest(TreeNode* root, int k) {
+        vector<int> a;
+        dfs(root,a);
+        sort(a.begin(),a.end());
+        return a[k-1];
     }
 };
