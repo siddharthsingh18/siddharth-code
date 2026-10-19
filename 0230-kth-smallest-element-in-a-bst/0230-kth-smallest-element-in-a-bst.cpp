@@ -11,19 +11,19 @@
  */
 class Solution {
 public:
-    void dfs(TreeNode* root, vector<int>& a){
-     if  (!root)  return;
-    a.push_back(root->val);
-    dfs(root->left,a);
-    dfs(root->right,a);
-    }
-    
-    
-    
-        int kthSmallest(TreeNode* root, int k) {
-        vector<int> a;
-        dfs(root,a);
-        sort(a.begin(),a.end());
-        return a[k-1];
+    int kthSmallest(TreeNode* root, int k) {
+        priority_queue<int, vector<int>,greater<int>> pq;
+         function<void(TreeNode*)> dfs = [&](TreeNode* node) {
+            if(!node) return;
+            pq.push(node->val);
+            dfs(node->left);
+            dfs(node->right);
+         };
+         dfs(root);
+         while(k>1){
+            pq.pop();
+            k--;
+         }
+         return pq.top();
     }
 };
