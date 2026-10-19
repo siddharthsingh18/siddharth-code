@@ -98,6 +98,7 @@ To practice writing readable, well-documented code under constraints.
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
@@ -415,6 +416,7 @@ To practice writing readable, well-documented code under constraints.
 | [0747-largest-number-at-least-twice-of-others](https://github.com/siddharthsingh18/siddharth-code/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0769-max-chunks-to-make-sorted](https://github.com/siddharthsingh18/siddharth-code/tree/master/0769-max-chunks-to-make-sorted) |
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0922-sort-array-by-parity-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0922-sort-array-by-parity-ii) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
@@ -690,6 +692,7 @@ To practice writing readable, well-documented code under constraints.
 | [0215-kth-largest-element-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Search Tree
@@ -779,6 +782,7 @@ To practice writing readable, well-documented code under constraints.
 | [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
 | [0692-top-k-frequent-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0692-top-k-frequent-words) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddharthsingh18/siddharth-code/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [1834-single-threaded-cpu](https://github.com/siddharthsingh18/siddharth-code/tree/master/1834-single-threaded-cpu) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/siddharthsingh18/siddharth-code/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -868,6 +872,7 @@ To practice writing readable, well-documented code under constraints.
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
 | [0692-top-k-frequent-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0692-top-k-frequent-words) |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 ## Segment Tree
 |  |
 | ------- |
@@ -929,4 +934,16 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
