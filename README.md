@@ -539,6 +539,7 @@ To practice writing readable, well-documented code under constraints.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Depth-First Search
 |  |
@@ -568,6 +569,7 @@ To practice writing readable, well-documented code under constraints.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Stack
 |  |
@@ -674,6 +676,7 @@ To practice writing readable, well-documented code under constraints.
 | [0207-course-schedule](https://github.com/siddharthsingh18/siddharth-code/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/siddharthsingh18/siddharth-code/tree/master/0322-coin-change) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
