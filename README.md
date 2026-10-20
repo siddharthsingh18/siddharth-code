@@ -164,6 +164,7 @@ To practice writing readable, well-documented code under constraints.
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
 | [3838-weighted-word-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/3838-weighted-word-mapping) |
+| [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
@@ -364,6 +365,7 @@ To practice writing readable, well-documented code under constraints.
 | [2520-count-the-digits-that-divide-a-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/3536-maximum-product-of-two-digits) |
+| [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
 ## Number Theory
 |  |
 | ------- |
@@ -458,6 +460,7 @@ To practice writing readable, well-documented code under constraints.
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
+| [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -806,6 +809,7 @@ To practice writing readable, well-documented code under constraints.
 | ------- |
 | [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+| [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
 ## Rolling Hash
 |  |
 | ------- |
