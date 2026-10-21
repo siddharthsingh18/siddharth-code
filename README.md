@@ -311,6 +311,7 @@ To practice writing readable, well-documented code under constraints.
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/3838-weighted-word-mapping) |
 | [3856-trim-trailing-vowels](https://github.com/siddharthsingh18/siddharth-code/tree/master/3856-trim-trailing-vowels) |
+| [3863-minimum-operations-to-sort-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/siddharthsingh18/siddharth-code/tree/master/3931-check-adjacent-digit-differences) |
 ## Counting
