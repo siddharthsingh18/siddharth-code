@@ -161,6 +161,7 @@ To practice writing readable, well-documented code under constraints.
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/siddharthsingh18/siddharth-code/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
 | [3838-weighted-word-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/3838-weighted-word-mapping) |
@@ -736,6 +737,7 @@ To practice writing readable, well-documented code under constraints.
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/siddharthsingh18/siddharth-code/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/siddharthsingh18/siddharth-code/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Simulation
 |  |
 | ------- |
