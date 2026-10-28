@@ -78,6 +78,7 @@ To practice writing readable, well-documented code under constraints.
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
+| [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0503-next-greater-element-ii) |
@@ -522,6 +523,7 @@ To practice writing readable, well-documented code under constraints.
 | [0338-counting-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0338-counting-bits) |
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
+| [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0518-coin-change-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
@@ -550,6 +552,7 @@ To practice writing readable, well-documented code under constraints.
 | [0090-subsets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/siddharthsingh18/siddharth-code/tree/master/0131-palindrome-partitioning) |
+| [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 ## Tree
 |  |
 | ------- |
@@ -993,11 +996,13 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
