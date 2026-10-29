@@ -594,6 +594,7 @@ To practice writing readable, well-documented code under constraints.
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
@@ -721,6 +722,7 @@ To practice writing readable, well-documented code under constraints.
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
+| [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Divide and Conquer
 |  |
@@ -896,6 +898,7 @@ To practice writing readable, well-documented code under constraints.
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -903,6 +906,7 @@ To practice writing readable, well-documented code under constraints.
 | [0133-clone-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/siddharthsingh18/siddharth-code/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Topological Sort
 |  |
 | ------- |
