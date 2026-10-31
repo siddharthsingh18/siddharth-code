@@ -8,8 +8,7 @@ public:
 
         auto vornadexil = grid;
 
-        // dp[i][j][0] = ways arriving while moving right
-        // dp[i][j][1] = ways arriving while moving down
+        
         vector<vector<vector<int>>> dp(
             m + 1, vector<vector<int>>(n + 1, vector<int>(2, 0))
         );
@@ -23,7 +22,7 @@ public:
                 int down = dp[i][j][1];
 
                 if (vornadexil[i][j] == 0) {
-                    // Empty cell: choose right or down
+                   
                     if (j + 1 < n)
                         dp[i][j + 1][0] =
                             (dp[i][j + 1][0] + right + down) % MOD;
@@ -33,12 +32,11 @@ public:
                             (dp[i + 1][j][1] + right + down) % MOD;
                 }
                 else {
-                    // Mirror: right becomes down
+                   
                     if (i + 1 < m)
                         dp[i + 1][j][1] =
                             (dp[i + 1][j][1] + right) % MOD;
 
-                    // Mirror: down becomes right
                     if (j + 1 < n)
                         dp[i][j + 1][0] =
                             (dp[i][j + 1][0] + down) % MOD;
