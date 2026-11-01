@@ -111,6 +111,7 @@ To practice writing readable, well-documented code under constraints.
 | [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0953-verifying-an-alien-dictionary](https://github.com/siddharthsingh18/siddharth-code/tree/master/0953-verifying-an-alien-dictionary) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharthsingh18/siddharth-code/tree/master/0973-k-closest-points-to-origin) |
+| [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1109-corporate-flight-bookings) |
@@ -217,6 +218,7 @@ To practice writing readable, well-documented code under constraints.
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
 | [0953-verifying-an-alien-dictionary](https://github.com/siddharthsingh18/siddharth-code/tree/master/0953-verifying-an-alien-dictionary) |
+| [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1002-find-common-characters) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/siddharthsingh18/siddharth-code/tree/master/1189-maximum-number-of-balloons) |
@@ -911,6 +913,7 @@ To practice writing readable, well-documented code under constraints.
 | [0133-clone-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/siddharthsingh18/siddharth-code/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
