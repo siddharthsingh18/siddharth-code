@@ -79,6 +79,7 @@ To practice writing readable, well-documented code under constraints.
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
@@ -370,6 +371,7 @@ To practice writing readable, well-documented code under constraints.
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/0292-nim-game) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
@@ -435,6 +437,7 @@ To practice writing readable, well-documented code under constraints.
 | [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/siddharthsingh18/siddharth-code/tree/master/0506-relative-ranks) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0692-top-k-frequent-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0692-top-k-frequent-words) |
