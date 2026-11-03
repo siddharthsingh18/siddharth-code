@@ -174,6 +174,7 @@ To practice writing readable, well-documented code under constraints.
 | [3665-twisted-mirror-path-count](https://github.com/siddharthsingh18/siddharth-code/tree/master/3665-twisted-mirror-path-count) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3838-weighted-word-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/3838-weighted-word-mapping) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/siddharthsingh18/siddharth-code/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -387,6 +388,7 @@ To practice writing readable, well-documented code under constraints.
 | [2520-count-the-digits-that-divide-a-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/3536-maximum-product-of-two-digits) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
 ## Number Theory
 |  |
