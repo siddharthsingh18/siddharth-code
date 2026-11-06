@@ -159,6 +159,7 @@ To practice writing readable, well-documented code under constraints.
 | [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2733-neither-minimum-nor-maximum) |
+| [2747-count-zero-request-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/siddharthsingh18/siddharth-code/tree/master/2784-check-if-array-is-good) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2974-minimum-number-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/2974-minimum-number-game) |
@@ -245,6 +246,7 @@ To practice writing readable, well-documented code under constraints.
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
+| [2747-count-zero-request-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/siddharthsingh18/siddharth-code/tree/master/2784-check-if-array-is-good) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -429,6 +431,7 @@ To practice writing readable, well-documented code under constraints.
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/siddharthsingh18/siddharth-code/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2747-count-zero-request-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/2747-count-zero-request-servers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sorting
 |  |
@@ -478,6 +481,7 @@ To practice writing readable, well-documented code under constraints.
 | [2475-number-of-unequal-triplets-in-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2733-neither-minimum-nor-maximum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2733-neither-minimum-nor-maximum) |
+| [2747-count-zero-request-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/siddharthsingh18/siddharth-code/tree/master/2784-check-if-array-is-good) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2974-minimum-number-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/2974-minimum-number-game) |
