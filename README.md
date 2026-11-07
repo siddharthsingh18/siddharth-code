@@ -141,6 +141,7 @@ To practice writing readable, well-documented code under constraints.
 | [1684-count-the-number-of-consistent-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1834-single-threaded-cpu](https://github.com/siddharthsingh18/siddharth-code/tree/master/1834-single-threaded-cpu) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
+| [1882-process-tasks-using-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/1882-process-tasks-using-servers) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/siddharthsingh18/siddharth-code/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1920-build-array-from-permutation](https://github.com/siddharthsingh18/siddharth-code/tree/master/1920-build-array-from-permutation) |
@@ -864,6 +865,7 @@ To practice writing readable, well-documented code under constraints.
 | [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharthsingh18/siddharth-code/tree/master/0973-k-closest-points-to-origin) |
 | [1834-single-threaded-cpu](https://github.com/siddharthsingh18/siddharth-code/tree/master/1834-single-threaded-cpu) |
+| [1882-process-tasks-using-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/1882-process-tasks-using-servers) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/siddharthsingh18/siddharth-code/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2974-minimum-number-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/2974-minimum-number-game) |
