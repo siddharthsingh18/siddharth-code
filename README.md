@@ -170,6 +170,7 @@ To practice writing readable, well-documented code under constraints.
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/siddharthsingh18/siddharth-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3467-transform-array-by-parity](https://github.com/siddharthsingh18/siddharth-code/tree/master/3467-transform-array-by-parity) |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
@@ -421,6 +422,7 @@ To practice writing readable, well-documented code under constraints.
 | [1480-running-sum-of-1d-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
+| [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
 |  |
 | ------- |
@@ -437,6 +439,7 @@ To practice writing readable, well-documented code under constraints.
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/siddharthsingh18/siddharth-code/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2747-count-zero-request-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/2747-count-zero-request-servers) |
+| [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/siddharthsingh18/siddharth-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 ## Sorting
