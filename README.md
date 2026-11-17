@@ -604,6 +604,7 @@ To practice writing readable, well-documented code under constraints.
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0102-binary-tree-level-order-traversal) |
@@ -622,6 +623,7 @@ To practice writing readable, well-documented code under constraints.
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -644,6 +646,7 @@ To practice writing readable, well-documented code under constraints.
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0102-binary-tree-level-order-traversal) |
@@ -663,6 +666,7 @@ To practice writing readable, well-documented code under constraints.
 | ------- |
 | [0020-valid-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0084-largest-rectangle-in-histogram) |
+| [0094-binary-tree-inorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/siddharthsingh18/siddharth-code/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharthsingh18/siddharth-code/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/siddharthsingh18/siddharth-code/tree/master/0155-min-stack) |
