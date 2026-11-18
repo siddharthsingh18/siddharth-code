@@ -332,6 +332,7 @@ To practice writing readable, well-documented code under constraints.
 | [2409-count-days-spent-together](https://github.com/siddharthsingh18/siddharth-code/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/siddharthsingh18/siddharth-code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/siddharthsingh18/siddharth-code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3794-reverse-string-prefix](https://github.com/siddharthsingh18/siddharth-code/tree/master/3794-reverse-string-prefix) |
