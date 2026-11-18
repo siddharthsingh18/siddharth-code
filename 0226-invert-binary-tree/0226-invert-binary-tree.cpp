@@ -12,10 +12,15 @@
 class Solution {
 public:
     TreeNode* invertTree(TreeNode* root) {
-        if (!root) return nullptr;
-        swap(root->left,root->right);
+        if (root==NULL){
+            return NULL;
+        }
+        TreeNode* temp=root->left;
+        root->left=root->right;
+        root->right=temp;
         invertTree(root->left);
-        invertTree(root->right);
-        return root;
+         invertTree(root->right);
+         return root;
+
     }
 };
