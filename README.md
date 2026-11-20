@@ -170,6 +170,7 @@ To practice writing readable, well-documented code under constraints.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/siddharthsingh18/siddharth-code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
@@ -503,6 +504,7 @@ To practice writing readable, well-documented code under constraints.
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
 | [3024-type-of-triangle](https://github.com/siddharthsingh18/siddharth-code/tree/master/3024-type-of-triangle) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/siddharthsingh18/siddharth-code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/siddharthsingh18/siddharth-code/tree/master/3467-transform-array-by-parity) |
 | [3536-maximum-product-of-two-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/3536-maximum-product-of-two-digits) |
@@ -575,6 +577,7 @@ To practice writing readable, well-documented code under constraints.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/siddharthsingh18/siddharth-code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/siddharthsingh18/siddharth-code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/siddharthsingh18/siddharth-code/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
