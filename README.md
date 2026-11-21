@@ -173,6 +173,7 @@ To practice writing readable, well-documented code under constraints.
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/siddharthsingh18/siddharth-code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/siddharthsingh18/siddharth-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3467-transform-array-by-parity](https://github.com/siddharthsingh18/siddharth-code/tree/master/3467-transform-array-by-parity) |
@@ -257,6 +258,7 @@ To practice writing readable, well-documented code under constraints.
 | [2747-count-zero-request-servers](https://github.com/siddharthsingh18/siddharth-code/tree/master/2747-count-zero-request-servers) |
 | [2784-check-if-array-is-good](https://github.com/siddharthsingh18/siddharth-code/tree/master/2784-check-if-array-is-good) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
@@ -335,6 +337,7 @@ To practice writing readable, well-documented code under constraints.
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/siddharthsingh18/siddharth-code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/siddharthsingh18/siddharth-code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3794-reverse-string-prefix](https://github.com/siddharthsingh18/siddharth-code/tree/master/3794-reverse-string-prefix) |
@@ -628,6 +631,7 @@ To practice writing readable, well-documented code under constraints.
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddharthsingh18/siddharth-code/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -653,6 +657,7 @@ To practice writing readable, well-documented code under constraints.
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Tree
