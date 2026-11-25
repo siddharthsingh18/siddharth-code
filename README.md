@@ -106,6 +106,7 @@ To practice writing readable, well-documented code under constraints.
 | [0819-most-common-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0819-most-common-word) |
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
@@ -236,6 +237,7 @@ To practice writing readable, well-documented code under constraints.
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0859-buddy-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0859-buddy-strings) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0929-unique-email-addresses](https://github.com/siddharthsingh18/siddharth-code/tree/master/0929-unique-email-addresses) |
 | [0953-verifying-an-alien-dictionary](https://github.com/siddharthsingh18/siddharth-code/tree/master/0953-verifying-an-alien-dictionary) |
@@ -642,6 +644,7 @@ To practice writing readable, well-documented code under constraints.
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddharthsingh18/siddharth-code/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0993-cousins-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -698,6 +701,7 @@ To practice writing readable, well-documented code under constraints.
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0700-search-in-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddharthsingh18/siddharth-code/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0993-cousins-in-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -837,6 +841,7 @@ To practice writing readable, well-documented code under constraints.
 | [0215-kth-largest-element-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharthsingh18/siddharth-code/tree/master/0973-k-closest-points-to-origin) |
