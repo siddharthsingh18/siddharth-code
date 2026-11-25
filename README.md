@@ -193,6 +193,7 @@ To practice writing readable, well-documented code under constraints.
 | [3882-minimum-xor-path-in-a-grid](https://github.com/siddharthsingh18/siddharth-code/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
+| [3934-smallest-unique-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3934-smallest-unique-subarray) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/siddharthsingh18/siddharth-code/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Hash Table
@@ -265,6 +266,7 @@ To practice writing readable, well-documented code under constraints.
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3803-count-residue-prefixes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3803-count-residue-prefixes) |
+| [3934-smallest-unique-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
 | ------- |
@@ -765,6 +767,7 @@ To practice writing readable, well-documented code under constraints.
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
+| [3934-smallest-unique-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3934-smallest-unique-subarray) |
 ## Linked List
 |  |
 | ------- |
@@ -904,6 +907,7 @@ To practice writing readable, well-documented code under constraints.
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
+| [3934-smallest-unique-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3934-smallest-unique-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -941,6 +945,7 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
+| [3934-smallest-unique-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3934-smallest-unique-subarray) |
 ## Recursion
 |  |
 | ------- |
@@ -1135,4 +1140,8 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Suffix Array
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3934-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
