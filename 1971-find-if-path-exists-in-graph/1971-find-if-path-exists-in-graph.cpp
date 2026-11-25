@@ -1,14 +1,16 @@
 class Solution {
 public:
-void dfs(int node,vector<vector<int>>& adj,vector<int>&visited){
-    visited[node]=1;
-    for(int x:adj[node]){
-        if(!visited[x]){
-            dfs(x,adj,visited);
-        }
+void dfs(int node, vector<vector<int>>& adj,vector<int>& visited){
+   visited[node]=1;
+   for(int x:adj[node]){
+    if(!visited[x]){
+        dfs(x,adj,visited);
     }
 
-}
+   }
+    }
+
+
     bool validPath(int n, vector<vector<int>>& edges, int source, int destination) {
         vector<vector<int>> adj(n);
         for(auto edge:edges){
