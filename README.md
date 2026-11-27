@@ -117,6 +117,7 @@ To practice writing readable, well-documented code under constraints.
 | [0950-reveal-cards-in-increasing-order](https://github.com/siddharthsingh18/siddharth-code/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0953-verifying-an-alien-dictionary](https://github.com/siddharthsingh18/siddharth-code/tree/master/0953-verifying-an-alien-dictionary) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharthsingh18/siddharth-code/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1004-max-consecutive-ones-iii) |
@@ -612,6 +613,7 @@ To practice writing readable, well-documented code under constraints.
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/siddharthsingh18/siddharth-code/tree/master/0304-range-sum-query-2d-immutable) |
 | [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
+| [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -833,6 +835,7 @@ To practice writing readable, well-documented code under constraints.
 | [0841-keys-and-rooms](https://github.com/siddharthsingh18/siddharth-code/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0993-cousins-in-binary-tree) |
+| [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
