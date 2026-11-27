@@ -93,6 +93,7 @@ To practice writing readable, well-documented code under constraints.
 | [0560-subarray-sum-equals-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0643-maximum-average-subarray-i) |
 | [0692-top-k-frequent-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 | [0739-daily-temperatures](https://github.com/siddharthsingh18/siddharth-code/tree/master/0739-daily-temperatures) |
@@ -610,6 +611,7 @@ To practice writing readable, well-documented code under constraints.
 | [0200-number-of-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/siddharthsingh18/siddharth-code/tree/master/0304-range-sum-query-2d-immutable) |
+| [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -673,6 +675,7 @@ To practice writing readable, well-documented code under constraints.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/siddharthsingh18/siddharth-code/tree/master/0841-keys-and-rooms) |
 | [0993-cousins-in-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0993-cousins-in-binary-tree) |
@@ -825,6 +828,7 @@ To practice writing readable, well-documented code under constraints.
 | [0226-invert-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/siddharthsingh18/siddharth-code/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [0797-all-paths-from-source-to-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/siddharthsingh18/siddharth-code/tree/master/0841-keys-and-rooms) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -1020,6 +1024,7 @@ To practice writing readable, well-documented code under constraints.
 | [0128-longest-consecutive-sequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
