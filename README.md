@@ -1039,6 +1039,7 @@ To practice writing readable, well-documented code under constraints.
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/siddharthsingh18/siddharth-code/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -1051,6 +1052,7 @@ To practice writing readable, well-documented code under constraints.
 | [0841-keys-and-rooms](https://github.com/siddharthsingh18/siddharth-code/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/siddharthsingh18/siddharth-code/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
 |  |
