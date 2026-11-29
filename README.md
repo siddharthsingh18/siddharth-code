@@ -108,6 +108,7 @@ To practice writing readable, well-documented code under constraints.
 | [0846-hand-of-straights](https://github.com/siddharthsingh18/siddharth-code/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/siddharthsingh18/siddharth-code/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0909-snakes-and-ladders](https://github.com/siddharthsingh18/siddharth-code/tree/master/0909-snakes-and-ladders) |
 | [0912-sort-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0912-sort-an-array) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
@@ -615,6 +616,7 @@ To practice writing readable, well-documented code under constraints.
 | [0240-search-a-2d-matrix-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/siddharthsingh18/siddharth-code/tree/master/0304-range-sum-query-2d-immutable) |
 | [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
+| [0909-snakes-and-ladders](https://github.com/siddharthsingh18/siddharth-code/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
@@ -840,6 +842,7 @@ To practice writing readable, well-documented code under constraints.
 | [0785-is-graph-bipartite](https://github.com/siddharthsingh18/siddharth-code/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/siddharthsingh18/siddharth-code/tree/master/0841-keys-and-rooms) |
+| [0909-snakes-and-ladders](https://github.com/siddharthsingh18/siddharth-code/tree/master/0909-snakes-and-ladders) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
