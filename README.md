@@ -128,6 +128,7 @@ To practice writing readable, well-documented code under constraints.
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/siddharthsingh18/siddharth-code/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1408-string-matching-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1408-string-matching-in-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -251,6 +252,7 @@ To practice writing readable, well-documented code under constraints.
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/siddharthsingh18/siddharth-code/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/siddharthsingh18/siddharth-code/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1370-increasing-decreasing-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/1370-increasing-decreasing-string) |
 | [1436-destination-city](https://github.com/siddharthsingh18/siddharth-code/tree/master/1436-destination-city) |
@@ -948,6 +950,7 @@ To practice writing readable, well-documented code under constraints.
 | [0703-kth-largest-element-in-a-stream](https://github.com/siddharthsingh18/siddharth-code/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/siddharthsingh18/siddharth-code/tree/master/0705-design-hashset) |
 | [0901-online-stock-span](https://github.com/siddharthsingh18/siddharth-code/tree/master/0901-online-stock-span) |
+| [1357-apply-discount-every-n-orders](https://github.com/siddharthsingh18/siddharth-code/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Function
 |  |
 | ------- |
