@@ -415,6 +415,7 @@ To practice writing readable, well-documented code under constraints.
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharthsingh18/siddharth-code/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/siddharthsingh18/siddharth-code/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1360-number-of-days-between-two-dates](https://github.com/siddharthsingh18/siddharth-code/tree/master/1360-number-of-days-between-two-dates) |
@@ -436,6 +437,7 @@ To practice writing readable, well-documented code under constraints.
 | [0204-count-primes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0258-add-digits) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/siddharthsingh18/siddharth-code/tree/master/1492-the-kth-factor-of-n) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/siddharthsingh18/siddharth-code/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Prefix Sum
@@ -798,6 +800,7 @@ To practice writing readable, well-documented code under constraints.
 | [0744-find-smallest-letter-greater-than-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/siddharthsingh18/siddharth-code/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -1034,6 +1037,7 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/siddharthsingh18/siddharth-code/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Union-Find
 |  |
@@ -1209,4 +1213,20 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/siddharthsingh18/siddharth-code/tree/master/0785-is-graph-bipartite) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
