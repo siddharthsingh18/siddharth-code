@@ -306,6 +306,7 @@ To practice writing readable, well-documented code under constraints.
 | [0459-repeated-substring-pattern](https://github.com/siddharthsingh18/siddharth-code/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
+| [0516-longest-palindromic-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0516-longest-palindromic-subsequence) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0692-top-k-frequent-words) |
 | [0748-shortest-completing-word](https://github.com/siddharthsingh18/siddharth-code/tree/master/0748-shortest-completing-word) |
@@ -608,6 +609,7 @@ To practice writing readable, well-documented code under constraints.
 | [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
+| [0516-longest-palindromic-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0518-coin-change-ii) |
 | [0918-maximum-sum-circular-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/siddharthsingh18/siddharth-code/tree/master/1143-longest-common-subsequence) |
