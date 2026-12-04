@@ -369,6 +369,7 @@ To practice writing readable, well-documented code under constraints.
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3856-trim-trailing-vowels](https://github.com/siddharthsingh18/siddharth-code/tree/master/3856-trim-trailing-vowels) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/siddharthsingh18/siddharth-code/tree/master/3884-first-matching-character-from-both-ends) |
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/siddharthsingh18/siddharth-code/tree/master/3931-check-adjacent-digit-differences) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -574,6 +575,7 @@ To practice writing readable, well-documented code under constraints.
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3794-reverse-string-prefix](https://github.com/siddharthsingh18/siddharth-code/tree/master/3794-reverse-string-prefix) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/siddharthsingh18/siddharth-code/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Dynamic Programming
 |  |
