@@ -122,6 +122,7 @@ To practice writing readable, well-documented code under constraints.
 | [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1002-find-common-characters) |
 | [1004-max-consecutive-ones-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1004-max-consecutive-ones-iii) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/siddharthsingh18/siddharth-code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1109-corporate-flight-bookings](https://github.com/siddharthsingh18/siddharth-code/tree/master/1109-corporate-flight-bookings) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siddharthsingh18/siddharth-code/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -628,6 +629,7 @@ To practice writing readable, well-documented code under constraints.
 | [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [0909-snakes-and-ladders](https://github.com/siddharthsingh18/siddharth-code/tree/master/0909-snakes-and-ladders) |
 | [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/siddharthsingh18/siddharth-code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/1267-count-servers-that-communicate) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -859,6 +861,7 @@ To practice writing readable, well-documented code under constraints.
 | [0958-check-completeness-of-a-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0993-cousins-in-binary-tree) |
 | [0994-rotting-oranges](https://github.com/siddharthsingh18/siddharth-code/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/siddharthsingh18/siddharth-code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/siddharthsingh18/siddharth-code/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/siddharthsingh18/siddharth-code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/siddharthsingh18/siddharth-code/tree/master/1254-number-of-closed-islands) |
