@@ -82,6 +82,7 @@ To practice writing readable, well-documented code under constraints.
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/siddharthsingh18/siddharth-code/tree/master/0496-next-greater-element-i) |
@@ -303,6 +304,7 @@ To practice writing readable, well-documented code under constraints.
 | [0424-longest-repeating-character-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/siddharthsingh18/siddharth-code/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/siddharthsingh18/siddharth-code/tree/master/0459-repeated-substring-pattern) |
+| [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0500-keyboard-row](https://github.com/siddharthsingh18/siddharth-code/tree/master/0500-keyboard-row) |
 | [0567-permutation-in-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/siddharthsingh18/siddharth-code/tree/master/0692-top-k-frequent-words) |
@@ -603,6 +605,7 @@ To practice writing readable, well-documented code under constraints.
 | [0377-combination-sum-iv](https://github.com/siddharthsingh18/siddharth-code/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0435-non-overlapping-intervals) |
+| [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0518-coin-change-ii) |
@@ -1203,12 +1206,14 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0416-partition-equal-subset-sum) |
+| [0474-ones-and-zeroes](https://github.com/siddharthsingh18/siddharth-code/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
