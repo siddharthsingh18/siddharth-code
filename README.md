@@ -364,6 +364,7 @@ To practice writing readable, well-documented code under constraints.
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/siddharthsingh18/siddharth-code/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/siddharthsingh18/siddharth-code/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/siddharthsingh18/siddharth-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3794-reverse-string-prefix](https://github.com/siddharthsingh18/siddharth-code/tree/master/3794-reverse-string-prefix) |
 | [3798-largest-even-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/3798-largest-even-number) |
@@ -768,6 +769,7 @@ To practice writing readable, well-documented code under constraints.
 | [1598-crawler-log-folder](https://github.com/siddharthsingh18/siddharth-code/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/siddharthsingh18/siddharth-code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/siddharthsingh18/siddharth-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/siddharthsingh18/siddharth-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -940,6 +942,7 @@ To practice writing readable, well-documented code under constraints.
 | [2974-minimum-number-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/siddharthsingh18/siddharth-code/tree/master/3360-stone-removal-game) |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/siddharthsingh18/siddharth-code/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3813-vowel-consonant-score](https://github.com/siddharthsingh18/siddharth-code/tree/master/3813-vowel-consonant-score) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/3838-weighted-word-mapping) |
