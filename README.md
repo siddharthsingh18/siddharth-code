@@ -166,6 +166,7 @@ To practice writing readable, well-documented code under constraints.
 | [2097-valid-arrangement-of-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/2097-valid-arrangement-of-pairs) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2256-minimum-average-difference](https://github.com/siddharthsingh18/siddharth-code/tree/master/2256-minimum-average-difference) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
@@ -465,6 +466,7 @@ To practice writing readable, well-documented code under constraints.
 | [1480-running-sum-of-1d-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/siddharthsingh18/siddharth-code/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
+| [2256-minimum-average-difference](https://github.com/siddharthsingh18/siddharth-code/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sliding Window
 |  |
