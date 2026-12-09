@@ -169,6 +169,7 @@ To practice writing readable, well-documented code under constraints.
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/siddharthsingh18/siddharth-code/tree/master/2256-minimum-average-difference) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2301-match-substring-after-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2412-minimum-money-required-before-transactions](https://github.com/siddharthsingh18/siddharth-code/tree/master/2412-minimum-money-required-before-transactions) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
@@ -275,6 +276,7 @@ To practice writing readable, well-documented code under constraints.
 | [2085-count-common-words-with-one-occurrence](https://github.com/siddharthsingh18/siddharth-code/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2301-match-substring-after-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/2301-match-substring-after-replacement) |
 | [2363-merge-similar-items](https://github.com/siddharthsingh18/siddharth-code/tree/master/2363-merge-similar-items) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/siddharthsingh18/siddharth-code/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
@@ -362,6 +364,7 @@ To practice writing readable, well-documented code under constraints.
 | [2243-calculate-digit-sum-of-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/siddharthsingh18/siddharth-code/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2299-strong-password-checker-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/2299-strong-password-checker-ii) |
+| [2301-match-substring-after-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/siddharthsingh18/siddharth-code/tree/master/2409-count-days-spent-together) |
 | [2418-sort-the-people](https://github.com/siddharthsingh18/siddharth-code/tree/master/2418-sort-the-people) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/siddharthsingh18/siddharth-code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -975,6 +978,7 @@ To practice writing readable, well-documented code under constraints.
 | [0459-repeated-substring-pattern](https://github.com/siddharthsingh18/siddharth-code/tree/master/0459-repeated-substring-pattern) |
 | [0796-rotate-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0796-rotate-string) |
 | [1408-string-matching-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/1408-string-matching-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/2301-match-substring-after-replacement) |
 ## Design
 |  |
 | ------- |
