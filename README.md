@@ -388,6 +388,7 @@ To practice writing readable, well-documented code under constraints.
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/siddharthsingh18/siddharth-code/tree/master/3931-check-adjacent-digit-differences) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
 |  |
 | ------- |
@@ -593,6 +594,7 @@ To practice writing readable, well-documented code under constraints.
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/siddharthsingh18/siddharth-code/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/siddharthsingh18/siddharth-code/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
+| [3983-subsequence-after-one-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
