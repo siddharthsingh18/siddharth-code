@@ -1,12 +1,15 @@
 class Solution {
 public:
     int maxProfit(vector<int>& p) {
-        int mn=p[0], ans=0;
-        for(int i=1; i<p.size();i++){
-            ans=max(ans,p[i]-mn);
-            mn=min(mn,p[i]);
-        }
-        return ans;
+       int m=INT_MAX;
+       int P=0;
+       for(int x:p){
+
+        m=min(x,m);
+        P=max(P,x-m);
+
+       }
+       return P;
     }
 
 };
