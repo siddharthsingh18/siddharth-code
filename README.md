@@ -196,6 +196,7 @@ To practice writing readable, well-documented code under constraints.
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/siddharthsingh18/siddharth-code/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3467-transform-array-by-parity](https://github.com/siddharthsingh18/siddharth-code/tree/master/3467-transform-array-by-parity) |
 | [3477-fruits-into-baskets-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3477-fruits-into-baskets-ii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3606-coupon-code-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3606-coupon-code-validator) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/siddharthsingh18/siddharth-code/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -480,6 +481,7 @@ To practice writing readable, well-documented code under constraints.
 | [1854-maximum-population-year](https://github.com/siddharthsingh18/siddharth-code/tree/master/1854-maximum-population-year) |
 | [2256-minimum-average-difference](https://github.com/siddharthsingh18/siddharth-code/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/siddharthsingh18/siddharth-code/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Sliding Window
 |  |
 | ------- |
@@ -640,6 +642,7 @@ To practice writing readable, well-documented code under constraints.
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/siddharthsingh18/siddharth-code/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/siddharthsingh18/siddharth-code/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/siddharthsingh18/siddharth-code/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/siddharthsingh18/siddharth-code/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/siddharthsingh18/siddharth-code/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3693-climbing-stairs-ii) |
@@ -1301,4 +1304,8 @@ To practice writing readable, well-documented code under constraints.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
