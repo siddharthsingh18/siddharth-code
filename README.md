@@ -439,6 +439,7 @@ To practice writing readable, well-documented code under constraints.
 | [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/siddharthsingh18/siddharth-code/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0672-bulb-switcher-ii) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/siddharthsingh18/siddharth-code/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharthsingh18/siddharth-code/tree/master/0973-k-closest-points-to-origin) |
 | [1201-ugly-number-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/1201-ugly-number-iii) |
@@ -729,6 +730,7 @@ To practice writing readable, well-documented code under constraints.
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddharthsingh18/siddharth-code/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/siddharthsingh18/siddharth-code/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0797-all-paths-from-source-to-target) |
@@ -895,6 +897,7 @@ To practice writing readable, well-documented code under constraints.
 | [0226-invert-binary-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/siddharthsingh18/siddharth-code/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/siddharthsingh18/siddharth-code/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/siddharthsingh18/siddharth-code/tree/master/0695-max-area-of-island) |
 | [0785-is-graph-bipartite](https://github.com/siddharthsingh18/siddharth-code/tree/master/0785-is-graph-bipartite) |
 | [0797-all-paths-from-source-to-target](https://github.com/siddharthsingh18/siddharth-code/tree/master/0797-all-paths-from-source-to-target) |
@@ -953,6 +956,7 @@ To practice writing readable, well-documented code under constraints.
 | [0338-counting-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0338-counting-bits) |
 | [0476-number-complement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0476-number-complement) |
 | [0477-total-hamming-distance](https://github.com/siddharthsingh18/siddharth-code/tree/master/0477-total-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/siddharthsingh18/siddharth-code/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0693-binary-number-with-alternating-bits) |
 | [1009-complement-of-base-10-integer](https://github.com/siddharthsingh18/siddharth-code/tree/master/1009-complement-of-base-10-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/siddharthsingh18/siddharth-code/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
