@@ -391,6 +391,7 @@ To practice writing readable, well-documented code under constraints.
 | [3856-trim-trailing-vowels](https://github.com/siddharthsingh18/siddharth-code/tree/master/3856-trim-trailing-vowels) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/siddharthsingh18/siddharth-code/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/siddharthsingh18/siddharth-code/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
 | [3931-check-adjacent-digit-differences](https://github.com/siddharthsingh18/siddharth-code/tree/master/3931-check-adjacent-digit-differences) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/siddharthsingh18/siddharth-code/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -459,6 +460,7 @@ To practice writing readable, well-documented code under constraints.
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/siddharthsingh18/siddharth-code/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/siddharthsingh18/siddharth-code/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/siddharthsingh18/siddharth-code/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -983,6 +985,7 @@ To practice writing readable, well-documented code under constraints.
 | [3813-vowel-consonant-score](https://github.com/siddharthsingh18/siddharth-code/tree/master/3813-vowel-consonant-score) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3838-weighted-word-mapping](https://github.com/siddharthsingh18/siddharth-code/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/siddharthsingh18/siddharth-code/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/siddharthsingh18/siddharth-code/tree/master/3921-score-validator) |
 ## Interactive
 |  |
