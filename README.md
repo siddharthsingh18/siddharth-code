@@ -236,6 +236,7 @@ To practice writing readable, well-documented code under constraints.
 | [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/siddharthsingh18/siddharth-code/tree/master/0349-intersection-of-two-arrays) |
@@ -311,6 +312,7 @@ To practice writing readable, well-documented code under constraints.
 | [0187-repeated-dna-sequences](https://github.com/siddharthsingh18/siddharth-code/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/siddharthsingh18/siddharth-code/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/siddharthsingh18/siddharth-code/tree/master/0208-implement-trie-prefix-tree) |
+| [0242-valid-anagram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/siddharthsingh18/siddharth-code/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/siddharthsingh18/siddharth-code/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/siddharthsingh18/siddharth-code/tree/master/0424-longest-repeating-character-replacement) |
@@ -514,6 +516,7 @@ To practice writing readable, well-documented code under constraints.
 | [0056-merge-intervals](https://github.com/siddharthsingh18/siddharth-code/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/siddharthsingh18/siddharth-code/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/siddharthsingh18/siddharth-code/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/siddharthsingh18/siddharth-code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/siddharthsingh18/siddharth-code/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/siddharthsingh18/siddharth-code/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/siddharthsingh18/siddharth-code/tree/master/0347-top-k-frequent-elements) |
