@@ -1135,6 +1135,7 @@ To practice writing readable, well-documented code under constraints.
 | [0841-keys-and-rooms](https://github.com/siddharthsingh18/siddharth-code/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/siddharthsingh18/siddharth-code/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/siddharthsingh18/siddharth-code/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/siddharthsingh18/siddharth-code/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/siddharthsingh18/siddharth-code/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/siddharthsingh18/siddharth-code/tree/master/2097-valid-arrangement-of-pairs) |
